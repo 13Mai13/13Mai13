@@ -6,6 +6,7 @@ I'm interested in what capable AI systems can do in adversarial environments: ho
 
 ### Working on now
 
+- [ai-malware-analyst](https://github.com/13Mai13/ai-malware-analyst) (AIMA): can a malware sample fool an AI analyst, and which defences stop it? An eval of tricks hidden in binaries against an LLM agent doing reverse engineering. Final project for a malware analysis diploma. In construction.
 - [agent-vcs](https://github.com/13Mai13/agent-vcs): source control for a world where most clients are agents, from scratch in Rust. Design first, nothing works yet.
 
 ### What's here
@@ -16,8 +17,6 @@ Most repos below are archived learning projects and short MVPs. Each README says
 - [llm-server](https://github.com/13Mai13/llm-server): LLM inference server with structured-output validation, batching and rate limiting
 - [inbox-search](https://github.com/13Mai13/inbox-search): semantic search over my open browser tabs
 - [pycones23](https://github.com/13Mai13/pycones23): my PyConES 2023 talk on ML experimentation with MLflow
-
-Work on AI safety and security is coming. I'll pin it here when it's worth showing.
 
 ### Elsewhere
 
