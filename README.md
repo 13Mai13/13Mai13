@@ -6,8 +6,8 @@ I'm interested in what capable AI systems can do in adversarial environments: ho
 
 ### Working on now
 
-- [ai-malware-analyst](https://github.com/13Mai13/ai-malware-analyst) (AIMA): can a malware sample fool an AI analyst, and which defences stop it? An eval of tricks hidden in binaries against an LLM agent doing reverse engineering. Final project for a malware analysis diploma. In construction.
-- [agent-vcs](https://github.com/13Mai13/agent-vcs): source control for a world where most clients are agents, from scratch in Rust. Design first, nothing works yet.
+- [ai-malware-analyst](https://github.com/13Mai13/ai-malware-analyst) (AIMA): can a malware sample fool an AI analyst, and which defences stop it? An eval of tricks hidden in binaries against an LLM agent doing reverse engineering. Final project for a malware analysis diploma. First end-to-end run works: one command runs a test in a disposable analysis VM.
+- [agent-vcs](https://github.com/13Mai13/agent-vcs): source control for a world where most clients are agents, from scratch in Rust. Design first. Content-addressed blob storage works; the rest is next.
 
 ### What's here
 
