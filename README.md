@@ -7,6 +7,7 @@ I'm interested in what capable AI systems can do in adversarial environments: ho
 ### Working on now
 
 - [ai-malware-analyst](https://github.com/13Mai13/ai-malware-analyst) (AIMA): can a malware sample fool an AI analyst, and which defences stop it? An eval of tricks hidden in binaries against an LLM agent doing reverse engineering. Final project for a malware analysis diploma. First end-to-end run works: one command runs a test in a disposable analysis VM.
+- [corral](https://github.com/13Mai13/corral): a tmux sidebar that keeps all my Claude Code sessions in one window: who's working, who's waiting for me, and what they've cost today. My side project. v0.1.0 is out: `uvx --from corral-agents corral --demo`
 - [agent-vcs](https://github.com/13Mai13/agent-vcs): source control for a world where most clients are agents, from scratch in Rust. Design first. Content-addressed blob storage works. Paused until January 2027.
 
 ### What's here
